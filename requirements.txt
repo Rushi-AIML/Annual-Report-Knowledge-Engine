@@ -1,0 +1,11 @@
+pymupdf
+flask
+python-dotenv
+chromadb
+sentence-transformers
+openai
+google-genai
+anthropic
+pydantic
+pytest
+requests

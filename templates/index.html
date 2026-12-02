@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Annual Report Knowledge Engine</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Annual Report Knowledge Engine</h1>
+
+            <p>
+                AI-powered Financial Document Question Answering
+            </p>
+        </header>
+
+        <section class="upload-section">
+
+            <h2>Upload Annual Report</h2>
+
+            <form id="uploadForm">
+
+                <input
+                    type="file"
+                    id="pdfFile"
+                    accept=".pdf"
+                    required
+                >
+
+                <button type="submit">
+                    Upload PDF
+                </button>
+
+            </form>
+
+            <p id="uploadStatus"></p>
+
+        </section>
+
+        <section class="question-section">
+
+            <h2>Ask Your Question</h2>
+
+            <textarea
+                id="question"
+                placeholder="Ask a question about the annual report..."
+            ></textarea>
+
+            <button id="askButton">
+                Ask Question
+            </button>
+
+            <div id="answer">
+                <h3>Answer</h3>
+
+                <p>Your answer will appear here.</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}">
+    </script>
+
+</body>
+
+</html>
